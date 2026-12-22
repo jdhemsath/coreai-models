@@ -1,3 +1,4 @@
+#if canImport(CoreAI)
 // Hashed n-gram row ids input (Qwen4) for the dynamic-shape sequential engine.
 //
 // Copyright 2026 Apple Inc.
@@ -44,3 +45,4 @@ struct NgramIdsInputHandler<Base: SyncInputHandler>: SyncInputHandler {
         return inputs
     }
 }
+#endif

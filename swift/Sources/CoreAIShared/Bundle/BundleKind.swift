@@ -1,3 +1,4 @@
+#if canImport(CoreAI)
 // Copyright 2026 Apple Inc.
 //
 // Use of this source code is governed by a BSD-3-clause license that can
@@ -26,3 +27,4 @@ public enum BundleKind: String, Codable, Sendable, CaseIterable {
     /// Decision models (GLiNER2.5-Decide): a text and named tasks in, a probability per label out.
     case decision
 }
+#endif

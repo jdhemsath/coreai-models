@@ -1,3 +1,4 @@
+#if canImport(CoreAI)
 // Copyright 2026 Apple Inc.
 //
 // Use of this source code is governed by a BSD-3-clause license that can
@@ -276,3 +277,4 @@ struct LatentPipelineWindow: Equatable {
     /// `stop`), when it fit the context.
     func keptPosition(stop: Int) -> Int { firstPosition + min(stop, encoded) - first + 1 }
 }
+#endif
